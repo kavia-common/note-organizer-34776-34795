@@ -1,49 +1,25 @@
-# lightningjs
+# Note Organizer - LightningJS (Blits) Frontend
 
-### lightningjs
+A modern notes UI built with LightningJS Blits following the Ocean Professional theme.
 
+Features:
+- Sidebar list of notes with scroll and active highlight
+- Editor pane for title and content
+- Add Note button in header
+- Save and Delete with confirmation
+- LocalStorage persistence
+- Keyboard navigation (arrows, Enter, Escape)
+- Clean modern styling with subtle rounded corners and dividers
 
-Welcome to the _lightningjs_ Lightning 3 Blits App!
+Run:
+1. npm install
+2. npm run dev
+3. Open the preview at port 3000
 
-### Getting started
+Shortcuts:
+- Sidebar: Up/Down to scroll, Enter to select
+- Editor: Enter to Save, Escape to close delete modal
+- Header: Enter on Add Note to create a new note
 
-Follow the steps below to get your Lightning 3 Blits App up and running in no time.
-
-#### IDE setup
-
-It is highly recommended to install the Blits [VS-code extension](https://marketplace.visualstudio.com/items?itemName=LightningJS.lightning-blits) which will give you template highlighting and improved autocompletion.
-
-#### Project setup
-
-Run the following command to install the dependencies of your App:
-
-```sh
-npm install
-```
-
-#### Build and run in development mode
-
-Run your App in development mode:
-
-```sh
-npm run dev
-```
-
-This command uses Vite to fire up a local server, with Hot Reloading support. Visit the provided link in your web browser to see the App in action.
-
-#### Build the App for production
-
-Create an optimized and minified version of your App:
-
-```sh
-npm run build
-```
-
-This will create a production version of the app in the `dist` folder.
-
-
-### Resources
-
-- [Blits documentation](https://lightningjs.io/v3-docs/blits/getting_started/intro.html) - official documentation
-- [Blits Example App](https://blits-demo.lightningjs.io/?source=true) - a great reference to learn by example
-- [Blits Components](https://lightningjs.io/blits-components.html) - off-the-shelf, basic and performant reference components
+Persistence:
+- Notes are saved in browser localStorage under key "notes_app_v1".
